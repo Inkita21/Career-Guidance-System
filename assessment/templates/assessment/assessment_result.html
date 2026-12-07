@@ -1,0 +1,273 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Career Assessment Result</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            background: #f3f4fb;
+            color: #26324a;
+            padding: 30px 15px;
+        }
+
+        .container {
+            max-width: 950px;
+            margin: auto;
+        }
+
+        .header {
+            background: linear-gradient(135deg, #172554, #5636a5);
+            color: white;
+            padding: 40px 25px;
+            border-radius: 18px;
+            text-align: center;
+            margin-bottom: 25px;
+        }
+
+        .header h1 {
+            font-size: 30px;
+            margin-bottom: 12px;
+        }
+
+        .header p {
+            color: #e0e7ff;
+            line-height: 1.6;
+        }
+
+        .card {
+            background: white;
+            padding: 28px;
+            border-radius: 15px;
+            margin-bottom: 22px;
+            box-shadow: 0 5px 20px rgba(30, 41, 80, 0.07);
+        }
+
+        h2 {
+            color: #172554;
+            font-size: 21px;
+            margin-bottom: 20px;
+        }
+
+        .score-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(140px, 1fr));
+            gap: 15px;
+        }
+
+        .score-box {
+            background: #f3f1ff;
+            border: 1px solid #e4defd;
+            padding: 20px;
+            border-radius: 12px;
+            text-align: center;
+        }
+
+        .score-box h3 {
+            color: #5636a5;
+            font-size: 16px;
+            margin-bottom: 10px;
+        }
+
+        .score {
+            font-size: 28px;
+            font-weight: bold;
+            color: #172554;
+        }
+
+        .best-match {
+            background: linear-gradient(135deg, #eeeaff, #f5f3ff);
+            border-left: 5px solid #7046c8;
+            padding: 25px;
+            border-radius: 12px;
+        }
+
+        .best-match p {
+            color: #64748b;
+            margin-bottom: 10px;
+        }
+
+        .best-match h3 {
+            color: #5636a5;
+            font-size: 27px;
+        }
+
+        .career-text {
+            background: #f8f9ff;
+            padding: 20px;
+            border-radius: 10px;
+            line-height: 1.8;
+            color: #334155;
+        }
+
+        .career-card {
+            background: #fafaff;
+            border: 1px solid #e5e7f5;
+            padding: 20px;
+            margin: 15px 0;
+            border-radius: 12px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            gap: 15px;
+            flex-wrap: wrap;
+        }
+
+        .career-card h3 {
+            color: #25346a;
+            font-size: 18px;
+        }
+
+        .btn {
+            display: inline-block;
+            background: linear-gradient(135deg, #263b80, #7046c8);
+            color: white;
+            padding: 12px 20px;
+            text-decoration: none;
+            border-radius: 8px;
+            font-weight: bold;
+            transition: 0.3s;
+            text-align: center;
+        }
+
+        .btn:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 5px 12px rgba(86, 54, 165, 0.25);
+        }
+
+        .empty-message {
+            color: #64748b;
+            background: #f8f9ff;
+            padding: 18px;
+            border-radius: 10px;
+        }
+
+        .actions {
+            text-align: center;
+            margin: 30px 0;
+        }
+
+        .actions .btn {
+            margin: 5px;
+        }
+
+        footer {
+            text-align: center;
+            color: #8490a5;
+            padding: 20px;
+            font-size: 13px;
+        }
+
+        @media (max-width: 600px) {
+            body {
+                padding: 15px 10px;
+            }
+
+            .header h1 {
+                font-size: 24px;
+            }
+
+            .card {
+                padding: 20px;
+            }
+
+            .career-card {
+                align-items: flex-start;
+                flex-direction: column;
+            }
+
+            .career-card .btn {
+                width: 100%;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+<div class="container">
+
+    <div class="header">
+        <h1>Your Career Assessment Result</h1>
+        <p>Discover your interests and explore career opportunities that match your strengths.</p>
+    </div>
+
+    <div class="card">
+        <h2>Career Interest Scores</h2>
+
+        <div class="score-grid">
+            {% for category, score in scores.items %}
+                <div class="score-box">
+                    <h3>{{ category }}</h3>
+                    <div class="score">{{ score }}</div>
+                </div>
+            {% endfor %}
+        </div>
+    </div>
+
+    <div class="card">
+        <h2>Your Best Matching Category</h2>
+
+        <div class="best-match">
+            <p>Your strongest career interest is:</p>
+            <h3>{{ best_category }}</h3>
+        </div>
+    </div>
+
+    <div class="card">
+        <h2>Recommended Careers</h2>
+
+        <div class="career-text">
+            {{ recommended_careers }}
+        </div>
+    </div>
+
+    <div class="card">
+        <h2>Your Recommended Career Roadmaps</h2>
+
+        {% for career in recommended_roadmaps %}
+
+            <div class="career-card">
+                <h3>{{ career }}</h3>
+
+                <a class="btn"
+                   href="{% url 'roadmap_detail' %}?career={{ career|urlencode }}">
+                    View Career Roadmap →
+                </a>
+            </div>
+
+        {% empty %}
+
+            <p class="empty-message">
+                No roadmaps available for this category yet.
+            </p>
+
+        {% endfor %}
+    </div>
+
+    <div class="actions">
+        <a class="btn" href="{% url 'career_assessment' %}">
+            ↻ Take Assessment Again
+        </a>
+
+        <a class="btn" href="{% url 'dashboard' %}">
+            Back to Dashboard
+        </a>
+    </div>
+
+    <footer>
+        © 2026 Career Guidance System | All Rights Reserved
+    </footer>
+
+</div>
+
+</body>
+</html>

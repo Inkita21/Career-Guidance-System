@@ -1,0 +1,247 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>{{ career_title }} Roadmap | Career Guidance</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            background: #f3f4fb;
+            color: #26324a;
+        }
+
+        .navbar {
+            background: #172554;
+            color: white;
+            padding: 20px 7%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 15px;
+        }
+
+        .logo {
+            font-size: 21px;
+            font-weight: bold;
+        }
+
+        .navbar a {
+            background: #5636a5;
+            color: white;
+            text-decoration: none;
+            padding: 10px 18px;
+            border-radius: 7px;
+        }
+
+        .hero {
+            background: linear-gradient(135deg, #172554, #5636a5);
+            color: white;
+            text-align: center;
+            padding: 50px 20px;
+        }
+
+        .hero h1 {
+            font-size: 30px;
+            margin-bottom: 15px;
+        }
+
+        .hero p {
+            color: #e0e7ff;
+            line-height: 1.7;
+        }
+
+        .container {
+            max-width: 900px;
+            margin: 40px auto;
+            padding: 0 20px;
+        }
+
+        .section-heading {
+            text-align: center;
+            margin-bottom: 30px;
+        }
+
+        .section-heading h2 {
+            color: #172554;
+            font-size: 24px;
+            margin-bottom: 10px;
+        }
+
+        .section-heading p {
+            color: #64748b;
+        }
+
+        .step {
+            position: relative;
+            background: white;
+            padding: 25px;
+            margin-bottom: 22px;
+            border-radius: 14px;
+            border: 1px solid #e7e8f2;
+            box-shadow: 0 5px 18px rgba(30, 41, 80, 0.06);
+            transition: 0.3s;
+        }
+
+        .step:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 8px 22px rgba(30, 41, 80, 0.10);
+        }
+
+        .step-number {
+            display: inline-block;
+            background: #eeeaff;
+            color: #5636a5;
+            padding: 9px 15px;
+            border-radius: 20px;
+            font-weight: bold;
+            font-size: 13px;
+            margin-bottom: 15px;
+        }
+
+        .step h2 {
+            color: #172554;
+            font-size: 20px;
+            margin-bottom: 12px;
+        }
+
+        .step-description {
+            color: #64748b;
+            line-height: 1.8;
+            margin-bottom: 18px;
+        }
+
+        .duration {
+            display: inline-block;
+            background: #e8f7ef;
+            color: #16804a;
+            padding: 9px 14px;
+            border-radius: 7px;
+            font-size: 14px;
+            font-weight: bold;
+        }
+
+        .empty-message {
+            background: white;
+            padding: 30px;
+            text-align: center;
+            border-radius: 12px;
+            color: #64748b;
+        }
+
+        .back-section {
+            text-align: center;
+            margin: 35px 0;
+        }
+
+        .back-btn {
+            display: inline-block;
+            background: linear-gradient(135deg, #263b80, #7046c8);
+            color: white;
+            text-decoration: none;
+            padding: 13px 25px;
+            border-radius: 8px;
+            font-weight: bold;
+            transition: 0.3s;
+        }
+
+        .back-btn:hover {
+            opacity: 0.9;
+            transform: translateY(-2px);
+        }
+
+        footer {
+            text-align: center;
+            padding: 25px;
+            color: #8490a5;
+            font-size: 13px;
+        }
+
+        @media (max-width: 600px) {
+            .hero h1 {
+                font-size: 24px;
+            }
+
+            .container {
+                margin: 25px auto;
+            }
+
+            .step {
+                padding: 20px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+<nav class="navbar">
+    <div class="logo">Career Guidance</div>
+
+    <a href="{% url 'dashboard' %}">← Dashboard</a>
+</nav>
+
+<section class="hero">
+    <h1>{{ career_title }} Career Roadmap</h1>
+    <p>Follow these learning steps to build your skills and achieve your career goals.</p>
+</section>
+
+<div class="container">
+
+    <div class="section-heading">
+        <h2>Your Learning Journey</h2>
+        <p>Complete each step to move closer to your professional goals.</p>
+    </div>
+
+    {% for step in steps %}
+
+    <div class="step">
+
+        <span class="step-number">
+            STEP {{ step.step_number }}
+        </span>
+
+        <h2>{{ step.step_title }}</h2>
+
+        <p class="step-description">
+            {{ step.description }}
+        </p>
+
+        <span class="duration">
+            Duration: {{ step.duration }}
+        </span>
+
+    </div>
+
+    {% empty %}
+
+    <div class="empty-message">
+        <h3>No Roadmap Steps Available</h3>
+        <p>Please check again later.</p>
+    </div>
+
+    {% endfor %}
+
+    <div class="back-section">
+        <a class="back-btn" href="{% url 'roadmap_list' %}">
+            ← Explore Other Careers
+        </a>
+    </div>
+
+</div>
+
+<footer>
+    © 2026 Career Guidance System | All Rights Reserved
+</footer>
+
+</body>
+</html>

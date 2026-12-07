@@ -1,0 +1,233 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Profile | Career Guidance</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            background: #f3f4fb;
+            color: #26324a;
+        }
+
+        .navbar {
+            background: #172554;
+            color: white;
+            padding: 20px 7%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 15px;
+        }
+
+        .logo {
+            font-size: 21px;
+            font-weight: bold;
+        }
+
+        .navbar a {
+            color: white;
+            text-decoration: none;
+            background: #5636a5;
+            padding: 10px 18px;
+            border-radius: 7px;
+        }
+
+        .hero {
+            background: linear-gradient(135deg, #172554, #5636a5);
+            color: white;
+            text-align: center;
+            padding: 45px 20px;
+        }
+
+        .avatar {
+            width: 85px;
+            height: 85px;
+            margin: 0 auto 15px;
+            background: white;
+            color: #5636a5;
+            border-radius: 50%;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            font-size: 38px;
+            font-weight: bold;
+        }
+
+        .hero h1 {
+            font-size: 28px;
+            margin-bottom: 10px;
+        }
+
+        .hero p {
+            color: #e0e7ff;
+        }
+
+        .container {
+            max-width: 750px;
+            margin: 40px auto;
+            padding: 0 20px;
+        }
+
+        .profile-card {
+            background: white;
+            padding: 30px;
+            border-radius: 15px;
+            box-shadow: 0 5px 20px rgba(30, 41, 80, 0.07);
+        }
+
+        .profile-card h2 {
+            color: #172554;
+            margin-bottom: 25px;
+            font-size: 22px;
+        }
+
+        .info-box {
+            display: flex;
+            justify-content: space-between;
+            gap: 15px;
+            padding: 17px 10px;
+            border-bottom: 1px solid #e8eaf2;
+        }
+
+        .info-box:last-child {
+            border-bottom: none;
+        }
+
+        .label {
+            color: #64748b;
+            font-weight: bold;
+        }
+
+        .value {
+            color: #172554;
+            text-align: right;
+            overflow-wrap: anywhere;
+        }
+
+        .actions {
+            text-align: center;
+            margin-top: 25px;
+        }
+
+        .btn {
+            display: inline-block;
+            background: linear-gradient(135deg, #263b80, #7046c8);
+            color: white;
+            padding: 13px 25px;
+            text-decoration: none;
+            border-radius: 8px;
+            font-weight: bold;
+            transition: 0.3s;
+        }
+
+        .btn:hover {
+            transform: translateY(-2px);
+        }
+
+        footer {
+            text-align: center;
+            padding: 25px;
+            color: #8490a5;
+            font-size: 13px;
+        }
+
+        @media (max-width: 600px) {
+            .container {
+                margin: 25px auto;
+            }
+
+            .profile-card {
+                padding: 20px;
+            }
+
+            .info-box {
+                flex-direction: column;
+                gap: 8px;
+            }
+
+            .value {
+                text-align: left;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+<nav class="navbar">
+    <div class="logo">Career Guidance</div>
+    <a href="{% url 'dashboard' %}">← Dashboard</a>
+</nav>
+
+<section class="hero">
+
+    <div class="avatar">👤</div>
+
+    <h1>Student Profile</h1>
+
+    <p>View your personal and educational information.</p>
+
+</section>
+
+<div class="container">
+
+    <div class="profile-card">
+
+        <h2>Personal Information</h2>
+
+        <div class="info-box">
+            <span class="label">Full Name</span>
+            <span class="value">{{ profile.full_name }}</span>
+        </div>
+
+        <div class="info-box">
+            <span class="label">Username</span>
+            <span class="value">{{ request.user.username }}</span>
+        </div>
+
+        <div class="info-box">
+            <span class="label">Email Address</span>
+            <span class="value">{{ request.user.email }}</span>
+        </div>
+
+        <div class="info-box">
+            <span class="label">Qualification</span>
+            <span class="value">{{ profile.qualification }}</span>
+        </div>
+
+        <div class="info-box">
+            <span class="label">Stream</span>
+            <span class="value">{{ profile.stream }}</span>
+        </div>
+
+        <div class="info-box">
+            <span class="label">Age</span>
+            <span class="value">{{ profile.age }}</span>
+        </div>
+
+    </div>
+
+    <div class="actions">
+        <a class="btn" href="{% url 'dashboard' %}">
+            Back to Dashboard
+        </a>
+    </div>
+
+</div>
+
+<footer>
+    © 2026 Career Guidance System | All Rights Reserved
+</footer>
+
+</body>
+</html>
