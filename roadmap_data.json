@@ -1,0 +1,854 @@
+[
+{
+  "model": "roadmap.careerroadmap",
+  "pk": 1,
+  "fields": {
+    "category": "Technical",
+    "career_title": "Python Developer",
+    "step_number": 1,
+    "step_title": "Learn Python Basics",
+    "description": "Variables, data types, loops and functions.",
+    "duration": "2 Weeks"
+  }
+},
+{
+  "model": "roadmap.careerroadmap",
+  "pk": 2,
+  "fields": {
+    "category": "Technical",
+    "career_title": "Python Developer",
+    "step_number": 2,
+    "step_title": "Learn OOP",
+    "description": "Classes, objects and inheritance.",
+    "duration": "2 Weeks"
+  }
+},
+{
+  "model": "roadmap.careerroadmap",
+  "pk": 3,
+  "fields": {
+    "category": "Technical",
+    "career_title": "Python Developer",
+    "step_number": 3,
+    "step_title": "Learn Django",
+    "description": "Build web applications using Django.",
+    "duration": "3 Weeks"
+  }
+},
+{
+  "model": "roadmap.careerroadmap",
+  "pk": 4,
+  "fields": {
+    "category": "Technical",
+    "career_title": "Python Developer",
+    "step_number": 4,
+    "step_title": "Learn MySQL",
+    "description": "Database design and queries.",
+    "duration": "2 Weeks"
+  }
+},
+{
+  "model": "roadmap.careerroadmap",
+  "pk": 5,
+  "fields": {
+    "category": "Technical",
+    "career_title": "Python Developer",
+    "step_number": 5,
+    "step_title": "Build Projects",
+    "description": "Create real-world Python projects.",
+    "duration": "4 Weeks"
+  }
+},
+{
+  "model": "roadmap.careerroadmap",
+  "pk": 6,
+  "fields": {
+    "category": "Technical",
+    "career_title": "Python Developer",
+    "step_number": 6,
+    "step_title": "Prepare for Interviews",
+    "description": "Practice coding and interview questions.",
+    "duration": "2 Weeks"
+  }
+},
+{
+  "model": "roadmap.careerroadmap",
+  "pk": 7,
+  "fields": {
+    "category": "Technical",
+    "career_title": "Full Stack Developer",
+    "step_number": 1,
+    "step_title": "Learn HTML and CSS",
+    "description": "Create and style web pages.",
+    "duration": "2 Weeks"
+  }
+},
+{
+  "model": "roadmap.careerroadmap",
+  "pk": 8,
+  "fields": {
+    "category": "Technical",
+    "career_title": "Full Stack Developer",
+    "step_number": 2,
+    "step_title": "Learn JavaScript",
+    "description": "Understand programming for websites.",
+    "duration": "3 Weeks"
+  }
+},
+{
+  "model": "roadmap.careerroadmap",
+  "pk": 9,
+  "fields": {
+    "category": "Technical",
+    "career_title": "Full Stack Developer",
+    "step_number": 3,
+    "step_title": "Learn Python",
+    "description": "Learn backend programming.",
+    "duration": "3 Weeks"
+  }
+},
+{
+  "model": "roadmap.careerroadmap",
+  "pk": 10,
+  "fields": {
+    "category": "Technical",
+    "career_title": "Full Stack Developer",
+    "step_number": 4,
+    "step_title": "Learn Django",
+    "description": "Develop backend applications.",
+    "duration": "3 Weeks"
+  }
+},
+{
+  "model": "roadmap.careerroadmap",
+  "pk": 11,
+  "fields": {
+    "category": "Technical",
+    "career_title": "Full Stack Developer",
+    "step_number": 5,
+    "step_title": "Learn MySQL",
+    "description": "Manage databases.",
+    "duration": "2 Weeks"
+  }
+},
+{
+  "model": "roadmap.careerroadmap",
+  "pk": 12,
+  "fields": {
+    "category": "Technical",
+    "career_title": "Full Stack Developer",
+    "step_number": 6,
+    "step_title": "Build Projects",
+    "description": "Develop a complete full-stack website.",
+    "duration": "4 Weeks"
+  }
+},
+{
+  "model": "roadmap.careerroadmap",
+  "pk": 13,
+  "fields": {
+    "category": "Technical",
+    "career_title": "Software Tester",
+    "step_number": 1,
+    "step_title": "Learn Software Testing Basics",
+    "description": "Understand SDLC and STLC.",
+    "duration": "2 Weeks"
+  }
+},
+{
+  "model": "roadmap.careerroadmap",
+  "pk": 14,
+  "fields": {
+    "category": "Technical",
+    "career_title": "Software Tester",
+    "step_number": 2,
+    "step_title": "Learn Manual Testing",
+    "description": "Practice test cases and bug reports.",
+    "duration": "3 Weeks"
+  }
+},
+{
+  "model": "roadmap.careerroadmap",
+  "pk": 15,
+  "fields": {
+    "category": "Technical",
+    "career_title": "Software Tester",
+    "step_number": 3,
+    "step_title": "Learn SQL",
+    "description": "Practice database testing.",
+    "duration": "2 Weeks"
+  }
+},
+{
+  "model": "roadmap.careerroadmap",
+  "pk": 16,
+  "fields": {
+    "category": "Technical",
+    "career_title": "Software Tester",
+    "step_number": 4,
+    "step_title": "Learn API Testing",
+    "description": "Understand API testing.",
+    "duration": "2 Weeks"
+  }
+},
+{
+  "model": "roadmap.careerroadmap",
+  "pk": 17,
+  "fields": {
+    "category": "Technical",
+    "career_title": "Software Tester",
+    "step_number": 5,
+    "step_title": "Learn Automation Testing",
+    "description": "Practice Selenium or Playwright.",
+    "duration": "4 Weeks"
+  }
+},
+{
+  "model": "roadmap.careerroadmap",
+  "pk": 18,
+  "fields": {
+    "category": "Technical",
+    "career_title": "Software Tester",
+    "step_number": 6,
+    "step_title": "Prepare for Interviews",
+    "description": "Practice testing interview questions.",
+    "duration": "2 Weeks"
+  }
+},
+{
+  "model": "roadmap.careerroadmap",
+  "pk": 19,
+  "fields": {
+    "category": "Creative",
+    "career_title": "UI/UX Designer",
+    "step_number": 1,
+    "step_title": "Learn Design Fundamentals",
+    "description": "Understand colours, typography and layouts.",
+    "duration": "2 Weeks"
+  }
+},
+{
+  "model": "roadmap.careerroadmap",
+  "pk": 20,
+  "fields": {
+    "category": "Creative",
+    "career_title": "UI/UX Designer",
+    "step_number": 2,
+    "step_title": "Learn Figma",
+    "description": "Practice interface design.",
+    "duration": "2 Weeks"
+  }
+},
+{
+  "model": "roadmap.careerroadmap",
+  "pk": 21,
+  "fields": {
+    "category": "Creative",
+    "career_title": "UI/UX Designer",
+    "step_number": 3,
+    "step_title": "Study UX Principles",
+    "description": "Understand user experience.",
+    "duration": "3 Weeks"
+  }
+},
+{
+  "model": "roadmap.careerroadmap",
+  "pk": 22,
+  "fields": {
+    "category": "Creative",
+    "career_title": "UI/UX Designer",
+    "step_number": 4,
+    "step_title": "Create Projects",
+    "description": "Design websites and mobile applications.",
+    "duration": "4 Weeks"
+  }
+},
+{
+  "model": "roadmap.careerroadmap",
+  "pk": 23,
+  "fields": {
+    "category": "Creative",
+    "career_title": "UI/UX Designer",
+    "step_number": 5,
+    "step_title": "Build Portfolio",
+    "description": "Showcase your design work.",
+    "duration": "2 Weeks"
+  }
+},
+{
+  "model": "roadmap.careerroadmap",
+  "pk": 24,
+  "fields": {
+    "category": "Analytical",
+    "career_title": "Data Analyst",
+    "step_number": 1,
+    "step_title": "Learn Excel",
+    "description": "Practice formulas and data handling.",
+    "duration": "2 Weeks"
+  }
+},
+{
+  "model": "roadmap.careerroadmap",
+  "pk": 25,
+  "fields": {
+    "category": "Analytical",
+    "career_title": "Data Analyst",
+    "step_number": 2,
+    "step_title": "Learn SQL",
+    "description": "Query and manage databases.",
+    "duration": "3 Weeks"
+  }
+},
+{
+  "model": "roadmap.careerroadmap",
+  "pk": 26,
+  "fields": {
+    "category": "Analytical",
+    "career_title": "Data Analyst",
+    "step_number": 3,
+    "step_title": "Learn Python",
+    "description": "Learn data analysis libraries.",
+    "duration": "3 Weeks"
+  }
+},
+{
+  "model": "roadmap.careerroadmap",
+  "pk": 27,
+  "fields": {
+    "category": "Analytical",
+    "career_title": "Data Analyst",
+    "step_number": 4,
+    "step_title": "Learn Power BI",
+    "description": "Create interactive dashboards.",
+    "duration": "3 Weeks"
+  }
+},
+{
+  "model": "roadmap.careerroadmap",
+  "pk": 28,
+  "fields": {
+    "category": "Analytical",
+    "career_title": "Data Analyst",
+    "step_number": 5,
+    "step_title": "Build Projects",
+    "description": "Analyze real-world datasets.",
+    "duration": "3 Weeks"
+  }
+},
+{
+  "model": "roadmap.careerroadmap",
+  "pk": 29,
+  "fields": {
+    "category": "Business",
+    "career_title": "Digital Marketing Executive",
+    "step_number": 1,
+    "step_title": "Learn Marketing Basics",
+    "description": "Understand digital marketing concepts.",
+    "duration": "2 Weeks"
+  }
+},
+{
+  "model": "roadmap.careerroadmap",
+  "pk": 30,
+  "fields": {
+    "category": "Business",
+    "career_title": "Digital Marketing Executive",
+    "step_number": 2,
+    "step_title": "Learn SEO",
+    "description": "Practice search engine optimization.",
+    "duration": "3 Weeks"
+  }
+},
+{
+  "model": "roadmap.careerroadmap",
+  "pk": 31,
+  "fields": {
+    "category": "Business",
+    "career_title": "Digital Marketing Executive",
+    "step_number": 3,
+    "step_title": "Learn Social Media Marketing",
+    "description": "Manage social media campaigns.",
+    "duration": "2 Weeks"
+  }
+},
+{
+  "model": "roadmap.careerroadmap",
+  "pk": 32,
+  "fields": {
+    "category": "Business",
+    "career_title": "Digital Marketing Executive",
+    "step_number": 4,
+    "step_title": "Learn Google Analytics",
+    "description": "Analyze website performance.",
+    "duration": "2 Weeks"
+  }
+},
+{
+  "model": "roadmap.careerroadmap",
+  "pk": 33,
+  "fields": {
+    "category": "Business",
+    "career_title": "Digital Marketing Executive",
+    "step_number": 5,
+    "step_title": "Build Portfolio",
+    "description": "Create marketing projects.",
+    "duration": "3 Weeks"
+  }
+},
+{
+  "model": "roadmap.careerroadmap",
+  "pk": 34,
+  "fields": {
+    "category": "Creative",
+    "career_title": "Graphic Designer",
+    "step_number": 1,
+    "step_title": "Learn Design Basics",
+    "description": "Study colours, shapes and typography.",
+    "duration": "2 Weeks"
+  }
+},
+{
+  "model": "roadmap.careerroadmap",
+  "pk": 35,
+  "fields": {
+    "category": "Creative",
+    "career_title": "Graphic Designer",
+    "step_number": 2,
+    "step_title": "Learn Photoshop",
+    "description": "Practice image editing.",
+    "duration": "3 Weeks"
+  }
+},
+{
+  "model": "roadmap.careerroadmap",
+  "pk": 36,
+  "fields": {
+    "category": "Creative",
+    "career_title": "Graphic Designer",
+    "step_number": 3,
+    "step_title": "Learn Illustrator",
+    "description": "Create vector graphics.",
+    "duration": "3 Weeks"
+  }
+},
+{
+  "model": "roadmap.careerroadmap",
+  "pk": 37,
+  "fields": {
+    "category": "Creative",
+    "career_title": "Graphic Designer",
+    "step_number": 4,
+    "step_title": "Create Projects",
+    "description": "Design posters and branding materials.",
+    "duration": "3 Weeks"
+  }
+},
+{
+  "model": "roadmap.careerroadmap",
+  "pk": 38,
+  "fields": {
+    "category": "Creative",
+    "career_title": "Graphic Designer",
+    "step_number": 5,
+    "step_title": "Build Portfolio",
+    "description": "Showcase your designs.",
+    "duration": "2 Weeks"
+  }
+},
+{
+  "model": "roadmap.careerroadmap",
+  "pk": 39,
+  "fields": {
+    "category": "Communication",
+    "career_title": "Teacher",
+    "step_number": 1,
+    "step_title": "Learn Subject Fundamentals",
+    "description": "Develop strong subject knowledge.",
+    "duration": "4 Weeks"
+  }
+},
+{
+  "model": "roadmap.careerroadmap",
+  "pk": 40,
+  "fields": {
+    "category": "Communication",
+    "career_title": "Teacher",
+    "step_number": 2,
+    "step_title": "Learn Communication Skills",
+    "description": "Improve speaking and explanation skills.",
+    "duration": "2 Weeks"
+  }
+},
+{
+  "model": "roadmap.careerroadmap",
+  "pk": 41,
+  "fields": {
+    "category": "Communication",
+    "career_title": "Teacher",
+    "step_number": 3,
+    "step_title": "Learn Teaching Methods",
+    "description": "Understand teaching techniques.",
+    "duration": "3 Weeks"
+  }
+},
+{
+  "model": "roadmap.careerroadmap",
+  "pk": 42,
+  "fields": {
+    "category": "Communication",
+    "career_title": "Teacher",
+    "step_number": 4,
+    "step_title": "Practice Teaching",
+    "description": "Conduct demonstration classes.",
+    "duration": "3 Weeks"
+  }
+},
+{
+  "model": "roadmap.careerroadmap",
+  "pk": 43,
+  "fields": {
+    "category": "Communication",
+    "career_title": "Teacher",
+    "step_number": 5,
+    "step_title": "Prepare for Interviews",
+    "description": "Practice teaching interviews.",
+    "duration": "2 Weeks"
+  }
+},
+{
+  "model": "roadmap.careerroadmap",
+  "pk": 44,
+  "fields": {
+    "category": "Business",
+    "career_title": "Business Analyst",
+    "step_number": 1,
+    "step_title": "Learn Business Fundamentals",
+    "description": "Understand business processes.",
+    "duration": "2 Weeks"
+  }
+},
+{
+  "model": "roadmap.careerroadmap",
+  "pk": 45,
+  "fields": {
+    "category": "Business",
+    "career_title": "Business Analyst",
+    "step_number": 2,
+    "step_title": "Learn Excel",
+    "description": "Practice data analysis.",
+    "duration": "2 Weeks"
+  }
+},
+{
+  "model": "roadmap.careerroadmap",
+  "pk": 46,
+  "fields": {
+    "category": "Business",
+    "career_title": "Business Analyst",
+    "step_number": 3,
+    "step_title": "Learn SQL",
+    "description": "Understand database queries.",
+    "duration": "3 Weeks"
+  }
+},
+{
+  "model": "roadmap.careerroadmap",
+  "pk": 47,
+  "fields": {
+    "category": "Business",
+    "career_title": "Business Analyst",
+    "step_number": 4,
+    "step_title": "Learn Requirement Analysis",
+    "description": "Practice gathering requirements.",
+    "duration": "3 Weeks"
+  }
+},
+{
+  "model": "roadmap.careerroadmap",
+  "pk": 48,
+  "fields": {
+    "category": "Business",
+    "career_title": "Business Analyst",
+    "step_number": 5,
+    "step_title": "Build Projects",
+    "description": "Prepare business case studies.",
+    "duration": "3 Weeks"
+  }
+},
+{
+  "model": "roadmap.careerroadmap",
+  "pk": 49,
+  "fields": {
+    "category": "Technical",
+    "career_title": "Cyber Security Analyst",
+    "step_number": 1,
+    "step_title": "Learn Networking Basics",
+    "description": "Understand computer networks.",
+    "duration": "3 Weeks"
+  }
+},
+{
+  "model": "roadmap.careerroadmap",
+  "pk": 50,
+  "fields": {
+    "category": "Technical",
+    "career_title": "Cyber Security Analyst",
+    "step_number": 2,
+    "step_title": "Learn Linux",
+    "description": "Practice Linux commands.",
+    "duration": "2 Weeks"
+  }
+},
+{
+  "model": "roadmap.careerroadmap",
+  "pk": 51,
+  "fields": {
+    "category": "Technical",
+    "career_title": "Cyber Security Analyst",
+    "step_number": 3,
+    "step_title": "Learn Security Fundamentals",
+    "description": "Understand cybersecurity concepts.",
+    "duration": "3 Weeks"
+  }
+},
+{
+  "model": "roadmap.careerroadmap",
+  "pk": 52,
+  "fields": {
+    "category": "Technical",
+    "career_title": "Cyber Security Analyst",
+    "step_number": 4,
+    "step_title": "Practice Security Labs",
+    "description": "Practice in authorized learning environments.",
+    "duration": "4 Weeks"
+  }
+},
+{
+  "model": "roadmap.careerroadmap",
+  "pk": 53,
+  "fields": {
+    "category": "Technical",
+    "career_title": "Cyber Security Analyst",
+    "step_number": 5,
+    "step_title": "Prepare for Interviews",
+    "description": "Study security concepts and scenarios.",
+    "duration": "2 Weeks"
+  }
+},
+{
+  "model": "roadmap.careerroadmap",
+  "pk": 54,
+  "fields": {
+    "category": "Communication",
+    "career_title": "HR Executive",
+    "step_number": 2,
+    "step_title": "Learn Recruitment and Selection",
+    "description": "NA",
+    "duration": "1 Month"
+  }
+},
+{
+  "model": "roadmap.careerroadmap",
+  "pk": 55,
+  "fields": {
+    "category": "Communication",
+    "career_title": "HR Executive",
+    "step_number": 2,
+    "step_title": "Learn Recruitment and Selection",
+    "description": "Learn how companies recruit, interview, and select employees.",
+    "duration": "1 Month"
+  }
+},
+{
+  "model": "roadmap.careerroadmap",
+  "pk": 56,
+  "fields": {
+    "category": "Communication",
+    "career_title": "HR Executive",
+    "step_number": 3,
+    "step_title": "Learn Payroll and Employee Management",
+    "description": "Understand salary processing, attendance, leave management and employee records.",
+    "duration": "1 Month"
+  }
+},
+{
+  "model": "roadmap.careerroadmap",
+  "pk": 57,
+  "fields": {
+    "category": "Communication",
+    "career_title": "HR Executive",
+    "step_number": 4,
+    "step_title": "Learn HR Software and Excel",
+    "description": "Learn MS Excel, HRMS software and employee data management.",
+    "duration": "1 Month"
+  }
+},
+{
+  "model": "roadmap.careerroadmap",
+  "pk": 58,
+  "fields": {
+    "category": "Communication",
+    "career_title": "HR Executive",
+    "step_number": 5,
+    "step_title": "Complete an HR Internship",
+    "description": "Gain practical experience in recruitment and HR operations.",
+    "duration": "2 Months"
+  }
+},
+{
+  "model": "roadmap.careerroadmap",
+  "pk": 59,
+  "fields": {
+    "category": "Communication",
+    "career_title": "HR Executive",
+    "step_number": 6,
+    "step_title": "Prepare for HR Executive Jobs",
+    "description": "Prepare your resume and practice HR interview questions.",
+    "duration": "1 Months"
+  }
+},
+{
+  "model": "roadmap.careerroadmap",
+  "pk": 60,
+  "fields": {
+    "category": "Creative",
+    "career_title": "Content Creator",
+    "step_number": 1,
+    "step_title": "Learn Content Creation Fundamentals",
+    "description": "Understand content creation basics and different content formats.",
+    "duration": "1 Month"
+  }
+},
+{
+  "model": "roadmap.careerroadmap",
+  "pk": 61,
+  "fields": {
+    "category": "Creative",
+    "career_title": "Content Creator",
+    "step_number": 2,
+    "step_title": "Learn Scriptwriting and Storytelling",
+    "description": "Learn to write engaging scripts, captions and stories.",
+    "duration": "1 Month"
+  }
+},
+{
+  "model": "roadmap.careerroadmap",
+  "pk": 62,
+  "fields": {
+    "category": "Creative",
+    "career_title": "Content Creator",
+    "step_number": 3,
+    "step_title": "Learn Video Editing and Design",
+    "description": "Develop basic video editing and graphic design skills. Learn to create attractive thumbnails, social media posts, short videos and reels using suitable editing and design tools.",
+    "duration": "2 Months"
+  }
+},
+{
+  "model": "roadmap.careerroadmap",
+  "pk": 63,
+  "fields": {
+    "category": "Creative",
+    "career_title": "Content Creator",
+    "step_number": 4,
+    "step_title": "Learn Social Media Platforms and SEO",
+    "description": "Understand platforms such as YouTube, Instagram and Facebook. Learn content optimization, SEO basics, hashtags, audience engagement and social media growth strategies.",
+    "duration": "1 Month"
+  }
+},
+{
+  "model": "roadmap.careerroadmap",
+  "pk": 64,
+  "fields": {
+    "category": "Creative",
+    "career_title": "Content Creator",
+    "step_number": 5,
+    "step_title": "Create a Content Portfolio",
+    "description": "Create and publish original content to demonstrate your creativity and skills. Build a portfolio containing videos, graphics, blogs or social media posts to showcase your work.",
+    "duration": "1 Month"
+  }
+},
+{
+  "model": "roadmap.careerroadmap",
+  "pk": 65,
+  "fields": {
+    "category": "Creative",
+    "career_title": "Content Creator",
+    "step_number": 6,
+    "step_title": "Apply for Content Creator Opportunities",
+    "description": "Prepare a professional resume and portfolio. Apply for content creator internships, freelance projects and job opportunities. Continue improving your skills through practical experience.",
+    "duration": "1 Month"
+  }
+},
+{
+  "model": "roadmap.careerroadmap",
+  "pk": 66,
+  "fields": {
+    "category": "Business",
+    "career_title": "Entrepreneur",
+    "step_number": 1,
+    "step_title": "Learn Business Fundamentals",
+    "description": "Understand the basics of business management, entrepreneurship, business models, and how businesses operate.",
+    "duration": "1 Month"
+  }
+},
+{
+  "model": "roadmap.careerroadmap",
+  "pk": 67,
+  "fields": {
+    "category": "Business",
+    "career_title": "Entrepreneur",
+    "step_number": 2,
+    "step_title": "Develop Business Ideas",
+    "description": "earn how to identify business opportunities, understand customer needs, research market demand, and develop innovative business ideas.",
+    "duration": "1 Month"
+  }
+},
+{
+  "model": "roadmap.careerroadmap",
+  "pk": 68,
+  "fields": {
+    "category": "Business",
+    "career_title": "Entrepreneur",
+    "step_number": 3,
+    "step_title": "Learn Marketing and Sales",
+    "description": "Learn digital marketing, branding, customer communication, sales strategies, and social media promotion to attract customers.",
+    "duration": "2 Months"
+  }
+},
+{
+  "model": "roadmap.careerroadmap",
+  "pk": 69,
+  "fields": {
+    "category": "Business",
+    "career_title": "Entrepreneur",
+    "step_number": 4,
+    "step_title": "Learn Financial Management",
+    "description": "Understand budgeting, investment planning, profit and loss, cash flow management, and basic accounting.",
+    "duration": "1 Month"
+  }
+},
+{
+  "model": "roadmap.careerroadmap",
+  "pk": 70,
+  "fields": {
+    "category": "Business",
+    "career_title": "Entrepreneur",
+    "step_number": 5,
+    "step_title": "Prepare a Business Plan",
+    "description": "Create a business plan including business goals, target customers, market research, pricing strategy, estimated costs, and expected profits.",
+    "duration": "1 Month"
+  }
+},
+{
+  "model": "roadmap.careerroadmap",
+  "pk": 71,
+  "fields": {
+    "category": "Business",
+    "career_title": "Entrepreneur",
+    "step_number": 6,
+    "step_title": "Start Your Own Business",
+    "description": "Learn how to launch a business, register it where required, promote products or services, manage customers, and monitor business growth.",
+    "duration": "3 Months"
+  }
+}
+]
