@@ -15,6 +15,25 @@
         box-sizing: border-box;
         font-family: 'Segoe UI', Arial, sans-serif;
     }
+    .admin-btn {
+    display: block;
+    width: 100%;
+    padding: 14px;
+    margin-top: 15px;
+    text-align: center;
+    text-decoration: none;
+    background: #172554;
+    color: white;
+    border-radius: 9px;
+    font-size: 15px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.admin-btn:hover {
+    background: #312e81;
+    transform: translateY(-2px);
+}
 
     body {
         min-height: 100vh;
@@ -351,6 +370,10 @@
         </button>
 
     </form>
+    <a href="{% url 'admin:login' %}" class="admin-btn">
+    🔐 Admin Login →
+</a>
+</a>
 
     <div class="register">
         Don't have an account?
