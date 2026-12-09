@@ -5,33 +5,36 @@ from django.db import transaction
 from .models import AssessmentQuestion, AssessmentAnswer
 from roadmap.models import CareerRoadmap
 
+import logging
+
+logger = logging.getLogger(__name__)
 
 @login_required(login_url='student_login')
 def career_assessment(request):
-
     questions = AssessmentQuestion.objects.all()
 
     if request.method == 'POST':
-
-        with transaction.atomic():
-
-            for question in questions:
-
-                selected_option = request.POST.get(
-                    f'question_{question.id}'
-                )
-
-                if selected_option in ['A', 'B', 'C', 'D']:
-
-                    AssessmentAnswer.objects.update_or_create(
-                        student=request.user,
-                        question=question,
-                        defaults={
-                            'selected_option': selected_option
-                        }
+        try:
+            with transaction.atomic():
+                for question in questions:
+                    selected_option = request.POST.get(
+                        f'question_{question.id}'
                     )
 
-        return redirect('assessment_result')
+                    if selected_option in ['A', 'B', 'C', 'D']:
+                        AssessmentAnswer.objects.update_or_create(
+                            student=request.user,
+                            question=question,
+                            defaults={
+                                'selected_option': selected_option
+                            }
+                        )
+
+            return redirect('assessment_result')
+
+        except Exception:
+            logger.exception("Assessment submission failed")
+            raise
 
     return render(
         request,

@@ -101,7 +101,7 @@ else:
             'ENGINE': 'django.db.backends.mysql',
             'NAME': 'career_guidance_db',
             'USER': 'root',
-            'PASSWORD': 'NewPassword123',
+            'PASSWORD': os.getenv('DB_PASSWORD'),
             'HOST': '127.0.0.1',
             'PORT': '3307',
         }
@@ -164,3 +164,19 @@ MAILERS = {
     },
 }
 
+LOGGING = {
+    'version': 1,
+    'disable_existing_loggers': False,
+    'handlers': {
+        'console': {
+            'class': 'logging.StreamHandler',
+        },
+    },
+    'loggers': {
+        'django': {
+            'handlers': ['console'],
+            'level': 'ERROR',
+            'propagate': True,
+        },
+    },
+}
