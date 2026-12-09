@@ -16,19 +16,36 @@ def career_assessment(request):
     if request.method == 'POST':
         try:
             with transaction.atomic():
+
                 for question in questions:
                     selected_option = request.POST.get(
                         f'question_{question.id}'
                     )
 
                     if selected_option in ['A', 'B', 'C', 'D']:
-                        AssessmentAnswer.objects.update_or_create(
+
+                        existing_answers = AssessmentAnswer.objects.filter(
                             student=request.user,
-                            question=question,
-                            defaults={
-                                'selected_option': selected_option
-                            }
+                            question=question
                         )
+
+                        answer = existing_answers.order_by('-id').first()
+
+                        if answer:
+                            answer.selected_option = selected_option
+                            answer.save()
+
+                            # Remove duplicate answers
+                            existing_answers.exclude(
+                                id=answer.id
+                            ).delete()
+
+                        else:
+                            AssessmentAnswer.objects.create(
+                                student=request.user,
+                                question=question,
+                                selected_option=selected_option
+                            )
 
             return redirect('assessment_result')
 
@@ -41,7 +58,6 @@ def career_assessment(request):
         'assessment/career_assessment.html',
         {'questions': questions}
     )
-
 
 @login_required(login_url='student_login')
 def assessment_result(request):
